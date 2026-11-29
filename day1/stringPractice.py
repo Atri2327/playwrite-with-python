@@ -1,6 +1,6 @@
 #string all methods
 
-str ="hello,world"
+str ="Hello,WorlD"
 
 # sUpper=str.upper()
 # sLower=str.lower()
@@ -21,8 +21,29 @@ str ="hello,world"
 
 #sReplace=str.replace("world","friends") #replace function takes two parameter old and new
 #print(sReplace)
-sSplitString =str.split(',')
-#print(sSplitString)
+sSplitString =str.split(',')  # split the string based on the parameter , note: default  parameter is space
+print(sSplitString)
+
+sJoin = ','.join(sSplitString)
+#print(sJoin)
+
+sFind =str.find('l')  #return the index
+#print(sFind)
+
+sCount =str.count('l') #return the count of a char
+print(sCount)
+
+sStartWith =str.startswith(('l'))  # return true false
+print(sStartWith)
+
+sEndWith =str.endswith(('d')) # return true false
+print(sEndWith)
+
+sSwapCase=str.swapcase()  #conert samll letter to caps and vise-versa
+print(sSwapCase)
+
+
+
 
 
 
